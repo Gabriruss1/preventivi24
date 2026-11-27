@@ -64,4 +64,16 @@
     <loc>https://gabriruss1.github.io/preventivi24/checklist.html</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://gabriruss1.github.io/preventivi24/guida-prezzo-basso.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gabriruss1.github.io/preventivi24/guida-consegna.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gabriruss1.github.io/preventivi24/guida-impianto-elettrico.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
