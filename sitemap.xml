@@ -32,4 +32,16 @@
     <loc>https://gabriruss1.github.io/preventivi24/cookie.html</loc>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://gabriruss1.github.io/preventivi24/serramenti.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gabriruss1.github.io/preventivi24/fotovoltaico.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gabriruss1.github.io/preventivi24/climatizzazione.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
